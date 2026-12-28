@@ -1,0 +1,103 @@
+
+/* Main Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background-color: #f4f6f9;
+  padding: 20px;
+}
+
+/* Material Card */
+mat-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  background-color: #ffffff;
+}
+
+/* Card Title */
+mat-card-title {
+  display: block;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+/* Card Content */
+mat-card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Input Fields */
+mat-form-field {
+  width: 100%;
+}
+
+/* Input Text */
+input {
+  font-size: 15px;
+}
+
+/* Error Message */
+mat-error {
+  font-size: 12px;
+}
+
+/* Sign Up Button */
+button[mat-raised-button] {
+  width: 100%;
+  height: 45px;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  transition: 0.3s ease;
+}
+
+/* Button Hover */
+button[mat-raised-button]:hover {
+  background-color: #1d4ed8;
+}
+
+/* Disabled Button */
+button[mat-raised-button]:disabled {
+  background-color: #9ca3af;
+  color: white;
+  cursor: not-allowed;
+}
+
+/* Password Visibility Button */
+button[mat-icon-button] {
+  color: #64748b;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container {
+    padding: 15px;
+  }
+
+  mat-card {
+    padding: 18px;
+  }
+
+  mat-card-title {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,168 @@
+/* Main Task List Container */
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  padding: 30px;
+  background-color: #f4f6f9;
+  min-height: 85vh;
+  align-items: start;
+}
+
+/* Task Card */
+.task-card {
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* Card Hover Effect */
+.task-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Task Details */
+.task-details {
+  padding: 22px;
+}
+
+/* Task Title */
+.task-name {
+  font-size: 21px;
+  font-weight: 600;
+  color: #263238;
+  margin: 0 0 12px;
+  word-break: break-word;
+}
+
+/* Task Description */
+.task-description {
+  font-size: 14px;
+  color: #757575;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  min-height: 40px;
+  word-break: break-word;
+}
+
+/* Task Information Section */
+.task-info {
+  padding: 15px 0;
+}
+
+/* Individual Information Row */
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eeeeee;
+  gap: 15px;
+}
+
+/* Information Labels */
+.info-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #455a64;
+}
+
+/* Information Values */
+.info-value {
+  font-size: 14px;
+  color: #263238;
+  font-weight: 500;
+  text-align: right;
+  word-break: break-word;
+}
+
+/* Action Buttons Container */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  padding-top: 15px;
+}
+
+/* Action Buttons */
+.actions button,
+.actions a {
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+/* View Button */
+.view-button {
+  color: #00897b;
+}
+
+.view-button:hover {
+  background-color: #e0f2f1;
+  transform: scale(1.1);
+}
+
+/* Update Button */
+.update-button {
+  color: #1976d2;
+}
+
+.update-button:hover {
+  background-color: #e3f2fd;
+  transform: scale(1.1);
+}
+
+/* Delete Button */
+.delete-button {
+  color: #e53935;
+}
+
+.delete-button:hover {
+  background-color: #ffebee;
+  transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .task-list {
+    grid-template-columns: 1fr;
+    padding: 15px;
+    gap: 18px;
+  }
+
+  .task-details {
+    padding: 18px;
+  }
+
+  .task-name {
+    font-size: 19px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .info-row {
+    align-items: flex-start;
+  }
+
+  .info-label,
+  .info-value {
+    font-size: 13px;
+  }
+
+  .actions{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+
+    .update-button{
+        margin-right: 10px;
+    }
+
+    .view-button{
+        margin-right: 10px;
+    }
+  }
+}

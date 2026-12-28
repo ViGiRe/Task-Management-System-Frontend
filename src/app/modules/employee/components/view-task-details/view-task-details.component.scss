@@ -1,0 +1,265 @@
+/* ==========================
+   MAIN PAGE
+========================== */
+
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 30px 20px;
+  background: #f1f5f6;
+}
+
+.task-list {
+  max-width: 950px;
+  margin: 20px auto;
+}
+
+/* ==========================
+   TASK DETAILS
+========================== */
+
+.task-details {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 10px;
+  border: 1px solid #e1e9e9;
+  border-left: 6px solid #009688;
+  box-shadow: 0 5px 20px rgba(20, 50, 50, 0.05);
+}
+
+.task-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #173b40;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.task-description {
+  font-size: 15px;
+  color: #718487;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+mat-divider {
+  margin: 25px 0;
+  border-color: #e5eded;
+}
+
+/* Task Information */
+
+.task-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.info-row {
+  background: #f5f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  border-bottom: 3px solid #c8e5e1;
+  transition: 0.3s ease;
+}
+
+.info-row:hover {
+  background: #eaf5f3;
+  border-bottom-color: #009688;
+}
+
+.info-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #829496;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.info-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #24494d;
+  word-break: break-word;
+}
+
+/* ==========================
+   COMMENT EDITOR
+========================== */
+
+.comment-card {
+  margin-top: 30px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e1e9e9;
+  box-shadow: 0 5px 20px rgba(20, 50, 50, 0.04);
+}
+
+.comment-card mat-card-content {
+  padding: 28px !important;
+}
+
+.comment-card h4 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #173b40;
+  margin-bottom: 25px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e5eded;
+}
+
+.comment-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.comment-card mat-form-field {
+  width: 100%;
+}
+
+.comment-card textarea {
+  min-height: 120px;
+  resize: vertical;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Publish Button */
+
+.comment-card button[mat-raised-button] {
+  align-self: flex-end;
+  min-width: 170px;
+  height: 46px;
+  border-radius: 6px;
+  background: #009688;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  box-shadow: 0 4px 10px rgba(0, 150, 136, 0.2);
+  transition: 0.3s ease;
+}
+
+.comment-card button[mat-raised-button]:hover:not(:disabled) {
+  background: #00796b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 150, 136, 0.25);
+}
+
+.comment-card button[mat-raised-button]:disabled {
+  background: #b8c9c7;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+/* ==========================
+   COMMENTS SECTION
+========================== */
+
+.task-list > div:last-child {
+  margin-top: 35px !important;
+}
+
+.task-list > div:last-child > h4 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #173b40;
+  margin-bottom: 25px;
+  padding-left: 12px;
+  border-left: 5px solid #009688;
+}
+
+/* Individual Comment */
+
+.task-list > div:last-child mat-card {
+  margin-top: 15px !important;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 1px solid #e1e9e9;
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgba(20, 50, 50, 0.04);
+  transition: 0.3s ease;
+}
+
+.task-list > div:last-child mat-card:hover {
+  border-color: #a8d9d2;
+  transform: translateX(4px);
+}
+
+/* Comment Avatar */
+
+.example-header-image {
+  background: #009688;
+  border: 3px solid #d8efeb;
+  background-size: cover;
+}
+
+/* Comment Author */
+
+.task-list mat-card-title {
+  color: #24494d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* Comment Date */
+
+.task-list mat-card-subtitle {
+  color: #92a2a3;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Comment Text */
+
+.task-list mat-card-content {
+  color: #647779;
+  font-size: 14px;
+  line-height: 1.8;
+  padding-top: 12px;
+  word-break: break-word;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 600px) {
+
+  :host {
+    padding: 12px;
+  }
+
+  .task-details {
+    padding: 22px 17px;
+  }
+
+  .task-name {
+    font-size: 22px;
+  }
+
+  .task-info {
+    grid-template-columns: 1fr;
+  }
+
+  .info-row {
+    padding: 16px;
+  }
+
+  .comment-card mat-card-content {
+    padding: 18px !important;
+  }
+
+  .comment-card h4 {
+    font-size: 19px;
+  }
+
+  .comment-card button[mat-raised-button] {
+    width: 100%;
+    align-self: stretch;
+  }
+
+}
